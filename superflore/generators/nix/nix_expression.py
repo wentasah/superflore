@@ -47,6 +47,7 @@ class NixLicense:
         '3-Clause-BSD': 'bsd3',
         'AGPL-3.0-only': 'agpl3Only',
         'AGPLv3': 'agpl3Only',
+        'ALv2': 'asl20', # Used in sick_safetyscanners2
         'ASL 2.0': 'asl20',
         'Apache-2': 'asl20',
         'Apache-2.0': 'asl20',
@@ -101,6 +102,7 @@ class NixLicense:
         'MPL-2.0-license': 'mpl20',
         'Mozilla-Public-License-2.0': 'mpl20',
         'PD': 'publicDomain',
+        'Unlicense': 'unlicense',
         'WTFPL': 'wtfpl',
         'Zlib': 'zlib',
         'Zlib-License': 'zlib',
